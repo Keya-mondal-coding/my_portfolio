@@ -205,7 +205,48 @@ if (modal) {
 }
 
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && modal && !modal.hidden) {
-    closeCaseStudy();
+  if (e.key === "Escape") {
+    if (modal && !modal.hidden) closeCaseStudy();
+    if (certModal && !certModal.hidden) closeCertModal();
   }
 });
+
+// Certificate PDF Viewer Modal
+const certModal = document.getElementById("certModal");
+const certModalClose = document.getElementById("certModalClose");
+const certModalTitle = document.getElementById("certModalTitle");
+const certModalFrame = document.getElementById("certModalFrame");
+const certModalLink = document.getElementById("certModalLink");
+const certPreviewBtns = document.querySelectorAll(".cert-preview-btn");
+
+function openCertModal(title, pdfUrl) {
+  if (!certModal) return;
+  certModalTitle.textContent = title;
+  certModalFrame.src = `${pdfUrl}#toolbar=0`;
+  certModalLink.href = pdfUrl;
+  certModal.hidden = false;
+  document.body.style.overflow = "hidden";
+}
+
+function closeCertModal() {
+  if (!certModal) return;
+  certModal.hidden = true;
+  certModalFrame.src = "";
+  document.body.style.overflow = "";
+}
+
+certPreviewBtns.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    openCertModal(btn.dataset.title, btn.dataset.pdf);
+  });
+});
+
+if (certModalClose) {
+  certModalClose.addEventListener("click", closeCertModal);
+}
+
+if (certModal) {
+  certModal.addEventListener("click", (e) => {
+    if (e.target === certModal) closeCertModal();
+  });
+}

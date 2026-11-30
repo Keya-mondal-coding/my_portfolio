@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificates — Keya Mondal</title>
+  <meta name="description" content="Verified certificates and credentials of Keya Mondal, Data Analyst." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html#top" class="brand">
+        <span class="brand-mark">KM</span>
+        <span class="brand-text">Keya <span class="brand-tld">Mondal</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#about">About</a>
+        <a href="index.html#work">Projects</a>
+        <a href="index.html#toolkit">Toolkit</a>
+        <a href="certificates.html" class="nav-active">Certificates</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-outline btn-sm">&larr; Back to Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-kicker">Credentials</span>
+            <h1>Certificates &amp; Achievements</h1>
+            <p class="section-sub">All verified certificates, hackathons, and simulations from <code>assets/certificates/</code>.</p>
+          </div>
+          <a href="index.html" class="btn btn-outline">&larr; Back to Portfolio</a>
+        </div>
+
+        <div class="cert-grid">
+          <!-- Certificate 1: ISRO Hackathon -->
+          <article class="cert-card">
+            <div class="cert-preview">
+              <iframe
+                src="assets/certificates/ISRO%20hackathon.pdf#toolbar=0&navpanes=0&scrollbar=0"
+                title="ISRO Hackathon Certificate Preview"
+                class="cert-frame"
+                loading="lazy"
+              ></iframe>
+              <span class="project-badge">Hackathon · PDF</span>
+            </div>
+            <div class="cert-body">
+              <h3>ISRO Hackathon</h3>
+              <p>Certificate of participation / achievement in the ISRO Hackathon.</p>
+              <div class="cert-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm cert-preview-btn"
+                  data-pdf="assets/certificates/ISRO%20hackathon.pdf"
+                  data-title="ISRO Hackathon"
+                >
+                  Preview Certificate
+                </button>
+                <a
+                  href="assets/certificates/ISRO%20hackathon.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm"
+                >
+                  Open PDF &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Certificate 2: EA Sports -->
+          <article class="cert-card">
+            <div class="cert-preview">
+              <iframe
+                src="assets/certificates/EA%20Sports.pdf#toolbar=0&navpanes=0&scrollbar=0"
+                title="EA Sports Certificate Preview"
+                class="cert-frame"
+                loading="lazy"
+              ></iframe>
+              <span class="project-badge">Certificate · PDF</span>
+            </div>
+            <div class="cert-body">
+              <h3>EA Sports</h3>
+              <p>Verified program / simulation completion certificate from EA Sports.</p>
+              <div class="cert-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm cert-preview-btn"
+                  data-pdf="assets/certificates/EA%20Sports.pdf"
+                  data-title="EA Sports"
+                >
+                  Preview Certificate
+                </button>
+                <a
+                  href="assets/certificates/EA%20Sports.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm"
+                >
+                  Open PDF &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Keya Mondal</span>
+      <span class="footer-note">Certificates Archive</span>
+    </div>
+  </footer>
+
+  <!-- Certificate PDF Viewer Modal -->
+  <div class="modal-backdrop" id="certModal" hidden>
+    <div class="modal-dialog cert-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+      <button type="button" class="modal-close" id="certModalClose" aria-label="Close certificate preview">&times;</button>
+      <span class="section-kicker">Certificate</span>
+      <h2 id="certModalTitle">Certificate Title</h2>
+      <div class="cert-modal-frame-wrap">
+        <iframe id="certModalFrame" title="Certificate PDF Viewer" class="cert-modal-frame"></iframe>
+      </div>
+      <div class="cert-modal-footer">
+        <a id="certModalLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Open Full PDF in New Tab &nearr;</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

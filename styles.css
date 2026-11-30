@@ -1144,6 +1144,92 @@ a {
   box-shadow: var(--shadow-sm);
 }
 
+/* Certificates */
+.nav-links a.nav-active {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.cert-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+.cert-preview {
+  position: relative;
+  height: 260px;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.cert-frame {
+  width: 100%;
+  height: 100%;
+  border: none;
+  pointer-events: none;
+}
+
+.cert-body {
+  padding: 1.35rem 1.4rem 1.45rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.cert-body h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.12rem;
+}
+
+.cert-body p {
+  margin: 0 0 1.1rem;
+  color: var(--ink-muted);
+  font-size: 0.92rem;
+  flex-grow: 1;
+}
+
+.cert-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.cert-modal-dialog {
+  width: min(860px, 100%);
+}
+
+.cert-modal-frame-wrap {
+  margin: 0.75rem 0 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: #f1f5f9;
+  height: 62vh;
+}
+
+.cert-modal-frame {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.cert-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
 /* Responsive */
 @media (max-width: 960px) {
   .about-grid,
@@ -1163,6 +1249,7 @@ a {
   }
   .toolkit-grid,
   .projects-grid,
+  .cert-grid,
   .modal-grid,
   .timeline-item {
     grid-template-columns: 1fr;
