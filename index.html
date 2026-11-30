@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keya Mondal — Data Analyst Portfolio | keyamondal.tech</title>
+  <meta name="description" content="Portfolio of Keya Mondal, Data Analyst specializing in Python, Pandas, NumPy, Power BI, and Excel." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Draft Banner (easy to remove once resume details are filled in) -->
+  <div class="draft-banner" id="draftBanner">
+    <span><strong>Draft Preview</strong> — Built for <code>keyamondal.tech</code>. Placeholder projects &amp; timeline ready for Keya's resume.</span>
+    <button type="button" class="draft-close" id="closeDraftBanner" aria-label="Dismiss draft banner">&times;</button>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">KM</span>
+        <span class="brand-text">keyamondal<span class="brand-tld">.tech</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work">Projects</a>
+        <a href="#toolkit">Toolkit</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-outline btn-sm">Resume (Coming Soon)</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            Data Analyst · Python · Power BI · Excel
+          </div>
+          <h1>
+            Turning raw, messy datasets into <em>clear business decisions.</em>
+          </h1>
+          <p class="hero-lead">
+            Hi, I'm <strong>Keya Mondal</strong>. I build automated data pipelines in Python, design executive-ready Power BI dashboards, and turn complex spreadsheets into actionable insights.
+          </p>
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary">Explore Case Studies</a>
+            <a href="#toolkit" class="btn btn-ghost">View Technical Stack &rarr;</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">Python</span>
+              <span class="metric-label">Pandas &amp; NumPy</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">Power BI</span>
+              <span class="metric-label">DAX &amp; Star Schema</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">Excel</span>
+              <span class="metric-label">Power Query &amp; Modeling</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual + Interactive Live Mini-Dashboard -->
+        <div class="hero-visual-wrap">
+          <div class="hero-art-card">
+            <img
+              src="assets/hero-analytics.jpg"
+              alt="Abstract data analytics visualization"
+              class="hero-art-img"
+              onerror="this.style.display='none'"
+            />
+          </div>
+
+          <div class="mini-dashboard" aria-label="Interactive sample analytics preview">
+            <div class="mini-dash-header">
+              <div>
+                <span class="mini-dash-kicker">LIVE PREVIEW · SAMPLE KPI</span>
+                <h2 class="mini-dash-title" id="chartTitle">Quarterly Revenue Trend</h2>
+              </div>
+              <div class="mini-dash-tabs" role="tablist">
+                <button type="button" class="dash-tab active" data-metric="revenue">Revenue</button>
+                <button type="button" class="dash-tab" data-metric="retention">Retention</button>
+                <button type="button" class="dash-tab" data-metric="efficiency">Efficiency</button>
+              </div>
+            </div>
+            <div class="mini-dash-kpis">
+              <div class="kpi-pill">
+                <span class="kpi-label">Headline</span>
+                <strong class="kpi-val" id="kpiMain">$1.42M</strong>
+              </div>
+              <div class="kpi-pill">
+                <span class="kpi-label">YoY Delta</span>
+                <strong class="kpi-val positive" id="kpiDelta">+18.4%</strong>
+              </div>
+              <div class="kpi-pill">
+                <span class="kpi-label">Tooling</span>
+                <strong class="kpi-val mono" id="kpiTool">Power BI</strong>
+              </div>
+            </div>
+            <div class="mini-chart-bars" id="miniChartBars" aria-hidden="true">
+              <!-- Populated by script.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Toolkit -->
+    <section id="toolkit" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Capabilities</span>
+          <h2>Analytical Toolkit</h2>
+          <p class="section-sub">Core technologies and workflows used to clean, model, and communicate data.</p>
+        </div>
+
+        <div class="toolkit-grid">
+          <article class="tool-card">
+            <div class="tool-icon tool-icon-teal">Py</div>
+            <h3>Python &amp; Data Wrangling</h3>
+            <p>End-to-end data cleaning, exploratory data analysis (EDA), and statistical feature engineering.</p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>Matplotlib / Seaborn</li>
+              <li>Jupyter</li>
+            </ul>
+          </article>
+
+          <article class="tool-card">
+            <div class="tool-icon tool-icon-amber">BI</div>
+            <h3>Business Intelligence</h3>
+            <p>Interactive executive dashboards with clean data models, dynamic measures, and drill-through views.</p>
+            <ul class="tag-list">
+              <li>Power BI</li>
+              <li>DAX</li>
+              <li>Power Query (M)</li>
+              <li>Star Schema</li>
+              <li>KPI Design</li>
+            </ul>
+          </article>
+
+          <article class="tool-card">
+            <div class="tool-icon tool-icon-slate">XL</div>
+            <h3>Excel &amp; Spreadsheets</h3>
+            <p>Automated financial &amp; operational workbooks that eliminate repetitive manual reporting.</p>
+            <ul class="tag-list">
+              <li>Microsoft Excel</li>
+              <li>Pivot Tables</li>
+              <li>XLOOKUP / INDEX-MATCH</li>
+              <li>Power Query</li>
+              <li>Data Validation</li>
+            </ul>
+          </article>
+
+          <article class="tool-card">
+            <div class="tool-icon tool-icon-blue">DB</div>
+            <h3>Querying &amp; Workflow</h3>
+            <p>Structured querying and reproducible reporting workflows ready to expand from her resume.</p>
+            <ul class="tag-list">
+              <li>SQL (CTEs &amp; Joins)</li>
+              <li>Data Cleaning</li>
+              <li>A/B Analysis</li>
+              <li>Storytelling</li>
+              <li>Git / Docs</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects (Draft Placeholders) -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-kicker">Selected Work (Draft Templates)</span>
+            <h2>Featured Case Studies</h2>
+            <p class="section-sub">Click any project to preview the case study layout. We'll swap these with Keya's real projects once her resume arrives.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects by tool">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="powerbi">Power BI</button>
+            <button type="button" class="filter-btn" data-filter="python">Python</button>
+            <button type="button" class="filter-btn" data-filter="excel">Excel</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1 -->
+          <article class="project-card" data-category="powerbi" data-project-id="0">
+            <div class="project-thumb thumb-pbi">
+              <div class="pbi-preview" aria-hidden="true">
+                <div class="pbi-kpis">
+                  <div class="pbi-kpi"><span>Net Sales</span><strong>$4.8M</strong></div>
+                  <div class="pbi-kpi"><span>Gross Margin</span><strong>38.2%</strong></div>
+                  <div class="pbi-kpi"><span>YoY Growth</span><strong class="pill-ok">+16.4%</strong></div>
+                </div>
+                <div class="pbi-bars">
+                  <div class="pbi-bar-row"><span>North</span><div class="pbi-track"><div class="pbi-fill" style="width: 86%"></div></div></div>
+                  <div class="pbi-bar-row"><span>West</span><div class="pbi-track"><div class="pbi-fill" style="width: 71%"></div></div></div>
+                  <div class="pbi-bar-row"><span>South</span><div class="pbi-track"><div class="pbi-fill" style="width: 58%"></div></div></div>
+                </div>
+              </div>
+              <span class="project-badge">Power BI · DAX</span>
+            </div>
+            <div class="project-body">
+              <h3>Executive Sales &amp; Margin Intelligence</h3>
+              <p>Interactive multi-page Power BI report tracking regional revenue, gross margin, and product category performance.</p>
+              <div class="project-meta">
+                <span>Star Schema</span>
+                <span>Time Intelligence</span>
+                <span>Drill-Through</span>
+              </div>
+              <button type="button" class="card-link">Read Case Study &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-category="python" data-project-id="1">
+            <div class="project-thumb thumb-python">
+              <div class="code-preview">
+                <div class="code-dots"><span></span><span></span><span></span></div>
+                <pre><code>import pandas as pd
+import numpy as np
+
+rfm = df.groupby("customer_id").agg(
+  recency=("order_date", lambda x: (ref - x.max()).days),
+  frequency=("order_id", "nunique"),
+  monetary=("net_revenue", "sum")
+)</code></pre>
+              </div>
+              <span class="project-badge">Python · Pandas · NumPy</span>
+            </div>
+            <div class="project-body">
+              <h3>Customer Churn &amp; RFM Segmentation</h3>
+              <p>Cleaned 100k+ transaction rows with Pandas &amp; NumPy to identify high-value segments and early churn indicators.</p>
+              <div class="project-meta">
+                <span>Pandas</span>
+                <span>NumPy</span>
+                <span>Cohort Analysis</span>
+              </div>
+              <button type="button" class="card-link">Read Case Study &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" data-category="excel" data-project-id="2">
+            <div class="project-thumb thumb-excel">
+              <div class="sheet-preview" aria-hidden="true">
+                <div class="sheet-row sheet-head"><span>SKU</span><span>Stock</span><span>Reorder</span><span>Status</span></div>
+                <div class="sheet-row"><span>A-104</span><span>1,420</span><span>500</span><span class="pill-ok">Healthy</span></div>
+                <div class="sheet-row"><span>B-219</span><span>180</span><span>250</span><span class="pill-warn">Reorder</span></div>
+                <div class="sheet-row"><span>C-087</span><span>940</span><span>400</span><span class="pill-ok">Healthy</span></div>
+              </div>
+              <span class="project-badge">Excel · Power Query</span>
+            </div>
+            <div class="project-body">
+              <h3>Automated Inventory &amp; Ops Tracker</h3>
+              <p>Dynamic Excel workbook using Power Query, XLOOKUP, and Pivot dashboards to automate weekly stock reporting.</p>
+              <div class="project-meta">
+                <span>Power Query</span>
+                <span>XLOOKUP</span>
+                <span>Pivot Tables</span>
+              </div>
+              <button type="button" class="card-link">Read Case Study &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card" data-category="python" data-project-id="3">
+            <div class="project-thumb thumb-funnel">
+              <div class="funnel-preview" aria-hidden="true">
+                <div class="funnel-step" style="width: 100%"><span>Visits</span><strong>100%</strong></div>
+                <div class="funnel-step" style="width: 72%"><span>Product View</span><strong>72%</strong></div>
+                <div class="funnel-step" style="width: 44%"><span>Add to Cart</span><strong>44%</strong></div>
+                <div class="funnel-step" style="width: 21%"><span>Checkout</span><strong>21%</strong></div>
+              </div>
+              <span class="project-badge">Python · EDA</span>
+            </div>
+            <div class="project-body">
+              <h3>E-Commerce Funnel &amp; A/B Test Study</h3>
+              <p>Statistical evaluation of checkout drop-offs and variant conversion lift using NumPy &amp; visual storytelling.</p>
+              <div class="project-meta">
+                <span>NumPy</span>
+                <span>Hypothesis Testing</span>
+                <span>Seaborn</span>
+              </div>
+              <button type="button" class="card-link">Read Case Study &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education (Ready for Resume) -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Background</span>
+          <h2>Experience &amp; Education</h2>
+          <p class="section-sub">Structured timeline ready to be populated with Keya's resume details.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date">YYYY — Present</div>
+            <div class="timeline-content">
+              <span class="timeline-tag">Role / Internship Placeholder</span>
+              <h3>Data Analyst / Intern — [Company Name]</h3>
+              <p>Analyzed operational datasets using Python, SQL, and Power BI; built recurring Excel &amp; BI reports for stakeholders.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">YYYY — YYYY</div>
+            <div class="timeline-content">
+              <span class="timeline-tag">Education Placeholder</span>
+              <h3>[Degree / Major] — [University / Institute]</h3>
+              <p>Relevant coursework in statistics, data analysis, programming in Python, and business intelligence.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">Certifications</div>
+            <div class="timeline-content">
+              <span class="timeline-tag">Credentials Placeholder</span>
+              <h3>Power BI, Python &amp; Excel Certifications</h3>
+              <p>Space for verified certifications, bootcamps, or Kaggle/GitHub highlights from her resume.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-card">
+        <div class="contact-copy">
+          <span class="section-kicker">Get in Touch</span>
+          <h2>Let's turn data into clarity.</h2>
+          <p>Open to Data Analyst roles, analytics internships, and freelance dashboarding projects.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:hello@keyamondal.tech" class="btn btn-primary">hello@keyamondal.tech</a>
+          <div class="social-row">
+            <a href="#contact" class="social-link" title="Add LinkedIn URL">LinkedIn &nearr;</a>
+            <a href="#contact" class="social-link" title="Add GitHub URL">GitHub &nearr;</a>
+            <a href="#contact" class="social-link" title="Add Kaggle / Portfolio URL">Kaggle &nearr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Keya Mondal · <strong>keyamondal.tech</strong></span>
+      <span class="footer-note">Draft v1 · Ready for resume content</span>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <span class="section-kicker" id="modalBadge">Power BI</span>
+      <h2 id="modalTitle">Project Title</h2>
+      <p class="modal-summary" id="modalSummary"></p>
+      <div class="modal-grid">
+        <div class="modal-box">
+          <h4>Business Problem</h4>
+          <p id="modalProblem"></p>
+        </div>
+        <div class="modal-box">
+          <h4>Analytical Approach</h4>
+          <p id="modalApproach"></p>
+        </div>
+      </div>
+      <div class="modal-impact">
+        <h4>Key Outcome (Sample Metric)</h4>
+        <p id="modalImpact"></p>
+      </div>
+      <div class="modal-footer">
+        <div class="project-meta" id="modalTags"></div>
+        <span class="modal-note">Draft template — will be updated with Keya's actual project links &amp; metrics.</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
