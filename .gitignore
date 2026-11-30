@@ -1,0 +1,27 @@
+# IDE & Workspace files
+*.code-workspace
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Vercel & Local Deployment
+.vercel/
+
+# Dependencies & Build outputs
+node_modules/
+dist/
+build/
+
+# Environment & Logs
+.env
+.env.*
+*.log
+
+# Python
+__pycache__/
+.venv/
+venv/
