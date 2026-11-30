@@ -98,15 +98,6 @@ const CASE_STUDIES = [
   },
 ];
 
-// Dismissible draft banner
-const draftBanner = document.getElementById("draftBanner");
-const closeDraftBanner = document.getElementById("closeDraftBanner");
-if (closeDraftBanner && draftBanner) {
-  closeDraftBanner.addEventListener("click", () => {
-    draftBanner.style.display = "none";
-  });
-}
-
 // Interactive Hero Mini-Dashboard
 const chartTitle = document.getElementById("chartTitle");
 const kpiMain = document.getElementById("kpiMain");
