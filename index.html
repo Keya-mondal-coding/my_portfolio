@@ -25,6 +25,7 @@
         <span class="brand-text">keyamondal<span class="brand-tld">.tech</span></span>
       </a>
       <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
         <a href="#work">Projects</a>
         <a href="#toolkit">Toolkit</a>
         <a href="#experience">Experience</a>
@@ -37,8 +38,64 @@
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero">
+    <!-- About Me Section (Opening) -->
+    <section id="about" class="about-hero">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            About Me · Keya Mondal
+          </div>
+          <h1>Hi, I'm <em>Keya Mondal.</em></h1>
+          <p class="about-intro">
+            I'm a Data Analyst who loves turning messy spreadsheets and raw datasets into clear stories, reliable metrics, and confident business decisions.
+          </p>
+
+          <div class="about-pillars">
+            <div class="about-pillar">
+              <span class="pillar-label">Who I Am</span>
+              <p>An analytical problem-solver with a strong foundation in data cleaning, exploratory analysis, and visual storytelling.</p>
+            </div>
+            <div class="about-pillar">
+              <span class="pillar-label">What I Do</span>
+              <p>I build automated workflows in <strong>Python (Pandas &amp; NumPy)</strong>, design interactive <strong>Power BI</strong> dashboards, and structure dynamic <strong>Excel</strong> reports.</p>
+            </div>
+            <div class="about-pillar">
+              <span class="pillar-label">My Goal</span>
+              <p>To help teams make faster, evidence-backed decisions—and grow into a high-impact Data Analyst solving real business problems.</p>
+            </div>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary">View My Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="about-photo-wrap">
+          <div class="about-photo-card">
+            <img
+              src="assets/keya-photo.jpg"
+              alt="Keya Mondal — Data Analyst"
+              class="about-photo-img"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="about-photo-placeholder" style="display: none;">
+              <div class="photo-avatar-ring">KM</div>
+              <p class="photo-placeholder-title">Keya Mondal</p>
+              <span class="photo-placeholder-hint">Add photo at <code>assets/keya-photo.jpg</code></span>
+            </div>
+            <div class="about-photo-caption">
+              <span class="status-dot"></span>
+              <span>Data Analyst · <strong>keyamondal.tech</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero / Live Analytics Preview Section -->
+    <section class="hero section-alt">
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="eyebrow">
@@ -119,7 +176,7 @@
     </section>
 
     <!-- Technical Toolkit -->
-    <section id="toolkit" class="section section-alt">
+    <section id="toolkit" class="section">
       <div class="container">
         <div class="section-header">
           <span class="section-kicker">Capabilities</span>
@@ -184,7 +241,7 @@
     </section>
 
     <!-- Featured Projects (Draft Placeholders) -->
-    <section id="work" class="section">
+    <section id="work" class="section section-alt">
       <div class="container">
         <div class="section-header section-header-row">
           <div>
@@ -308,7 +365,7 @@ rfm = df.groupby("customer_id").agg(
     </section>
 
     <!-- Experience & Education (Ready for Resume) -->
-    <section id="experience" class="section section-alt">
+    <section id="experience" class="section">
       <div class="container">
         <div class="section-header">
           <span class="section-kicker">Background</span>
