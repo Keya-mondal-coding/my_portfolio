@@ -860,7 +860,7 @@ a {
 
 .contact-card p {
   margin: 0 auto;
-  max-width: 56ch;
+  max-width: none;
   color: #cbd5e1;
 }
 
