@@ -995,15 +995,23 @@ a {
   color: var(--ink-subtle);
 }
 
+/* Anchor scroll offset for sticky header */
+section[id] {
+  scroll-margin-top: 69px;
+}
+
 /* About Me Opening Section */
 .about-hero {
-  padding: 4.5rem 0 4rem;
+  min-height: calc(100vh - 69px);
+  display: flex;
+  align-items: center;
+  padding: 2.5rem 0;
 }
 
 .about-grid {
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 3rem;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 3.25rem;
   align-items: center;
 }
 
@@ -1062,13 +1070,13 @@ a {
 
 .about-photo-wrap {
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
 }
 
 .about-photo-card {
   position: relative;
-  width: min(380px, 100%);
-  aspect-ratio: 4 / 5;
+  width: min(460px, 100%);
+  aspect-ratio: 3 / 4;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 20px;

@@ -45,56 +45,43 @@ const METRIC_PRESETS = {
 
 const CASE_STUDIES = [
   {
-    badge: "Power BI · DAX · Star Schema",
-    title: "Executive Sales & Margin Intelligence",
+    badge: "Power BI · DAX",
+    title: "Retail Sales Performance Dashboard",
     summary:
-      "Multi-page Power BI dashboard designed to give leadership instant visibility into regional revenue, margin leakage, and top-performing SKUs.",
+      "Interactive Power BI dashboard analyzing 2 years of retail sales data (50,000+ records) across 12 regions.",
     problem:
-      "Weekly sales numbers lived across disconnected CSV exports and manual spreadsheets, making regional margin comparisons slow and error-prone.",
+      "Manual weekly retail reporting across 12 regions was time-consuming and lacked clear visibility into YoY growth and underperforming areas.",
     approach:
-      "Modeled a clean Star Schema (FactSales + DimDate, DimProduct, DimRegion), wrote DAX time-intelligence measures (YoY, MoM, Rolling 90D), and added drill-through pages.",
+      "Designed DAX measures for YoY growth, regional performance, and top-product tracking, and presented findings to a simulated stakeholder panel.",
     impact:
-      "Sample placeholder: Reduced weekly reporting prep from ~6 hours to automated refresh and surfaced 3 underperforming product lines.",
-    tags: ["Power BI", "DAX", "Power Query", "Star Schema"],
+      "Cut manual reporting time by 70% and identified 3 underperforming regions for targeted promotional campaigns.",
+    tags: ["Power BI", "DAX", "50,000+ Records", "12 Regions"],
   },
   {
-    badge: "Python · Pandas · NumPy",
-    title: "Customer Churn & RFM Segmentation",
+    badge: "SQL · MySQL",
+    title: "Customer Churn Analysis",
     summary:
-      "End-to-end exploratory analysis and RFM (Recency, Frequency, Monetary) customer scoring built in Python.",
+      "Relational customer churn analysis across 5 tables in MySQL using window functions and Common Table Expressions (CTEs).",
     problem:
-      "Raw transaction logs contained duplicate orders, missing customer IDs, and inconsistent date formats that blocked retention reporting.",
+      "Customer behavior, transaction history, and support tickets were spread across 5 relational tables without unified churn-risk indicators.",
     approach:
-      "Built a reproducible Pandas & NumPy cleaning pipeline, engineered RFM quantiles, and visualized churn cohorts to flag at-risk high-value customers.",
+      "Joined customers, transactions, and support tickets in MySQL; wrote optimized queries with window functions and CTEs to compute customer lifetime value (CLV) and churn drivers.",
     impact:
-      "Sample placeholder: Identified the top 20% revenue-driving segment and isolated key drop-off windows after purchase #2.",
-    tags: ["Python", "Pandas", "NumPy", "Cohort Analysis"],
+      "Identified key churn drivers, informing a targeted retention strategy estimated to reduce churn by 15%.",
+    tags: ["SQL", "MySQL", "Window Functions", "CTEs"],
   },
   {
-    badge: "Microsoft Excel · Power Query",
-    title: "Automated Inventory & Ops Tracker",
+    badge: "Microsoft Excel · Pivot Tables",
+    title: "HR Attrition & Workforce Analysis",
     summary:
-      "Dynamic Excel reporting workbook that ingests raw warehouse exports and flags reorder thresholds automatically.",
+      "Automated HR attrition-tracking workbook analyzing 1,200+ employee records with Pivot Tables, VLOOKUP, and dynamic charts.",
     problem:
-      "Operations teams spent hours manually matching SKU stock levels with VLOOKUPs across multiple tabs each Monday.",
+      "HR attrition tracking across departments relied on manual spreadsheet consolidation, slowing down workforce reviews.",
     approach:
-      "Replaced manual copy-paste with Power Query ingestion, XLOOKUP relationships, conditional alert rules, and an executive Pivot summary.",
+      "Cleaned and structured 1,200+ employee records in Excel using Pivot Tables, VLOOKUP, conditional formatting, and dynamic visual charts.",
     impact:
-      "Sample placeholder: Cut weekly workbook refresh time by >70% and eliminated formula-breakage errors.",
-    tags: ["Excel", "Power Query", "XLOOKUP", "Pivot Tables"],
-  },
-  {
-    badge: "Python · Statistical EDA",
-    title: "E-Commerce Funnel & A/B Test Study",
-    summary:
-      "Conversion funnel breakdown and statistical A/B test evaluation comparing two checkout flows.",
-    problem:
-      "Product stakeholders saw high cart abandonment but didn't know which step caused the biggest drop-off or whether a UI test was statistically significant.",
-    approach:
-      "Aggregated session events in Pandas, computed step-to-step conversion rates, and ran hypothesis tests with NumPy to validate lift.",
-    impact:
-      "Sample placeholder: Pinpointed a 28% drop-off at shipping calculation and validated a +4.1% checkout lift at 95% confidence.",
-    tags: ["Python", "NumPy", "Seaborn", "A/B Testing"],
+      "Reduced manual reporting effort by 60% and surfaced department-wise attrition trends that supported a revised retention policy.",
+    tags: ["Excel", "Pivot Tables", "VLOOKUP", "Conditional Formatting"],
   },
 ];
 
